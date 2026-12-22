@@ -20,8 +20,12 @@ def _jupyter_labextension_paths():
     ]
 
 
-def _jupyter_server_extension_paths():
+def _jupyter_server_extension_points():
     return [{"module": "dask_labextension"}]
+
+
+def _jupyter_server_extension_paths():
+    return _jupyter_server_extension_points()
 
 
 def load_jupyter_server_extension(nb_server_app):
